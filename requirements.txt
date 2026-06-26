@@ -1,5 +1,6 @@
 deepagents
 langsmith[sandbox]
 slack-sdk
+python-pptx
 python-dotenv
 ipykernel
