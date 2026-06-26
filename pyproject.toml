@@ -1,0 +1,13 @@
+[project]
+name = "data-analysis-deep-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "deepagents>=0.6.12",
+    "ipykernel>=7.3.0",
+    "langsmith[sandbox]>=0.9.2",
+    "python-dotenv>=1.2.2",
+    "slack-sdk>=3.42.0",
+]

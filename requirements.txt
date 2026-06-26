@@ -1,0 +1,5 @@
+deepagents
+langsmith[sandbox]
+slack-sdk
+python-dotenv
+ipykernel
